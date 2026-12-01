@@ -10,5 +10,3 @@ https://camo.githubusercontent.com/58f631bbe9e53d4e93a36babfa164318740531eb6a7dd
 Thanks somecatintheworld for this!
 And also [Ketey IDE.](ketey-ide.github.io)
 
-# Use this!
-[https://photos.app.goo.gl/v67zaRGRzbfxaai59](https://scratch.mit.edu/users/Keyethewizard44/)
