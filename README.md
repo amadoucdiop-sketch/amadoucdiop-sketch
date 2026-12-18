@@ -10,3 +10,4 @@ https://camo.githubusercontent.com/58f631bbe9e53d4e93a36babfa164318740531eb6a7dd
 Thanks somecatintheworld for this!
 And also [Ketey IDE.](ketey-ide.github.io)
 
+[amadoucdiop-sketch's stats](https://github-stats-card-generator.vercel.app/api/svg?username=amadoucdiop-sketch&theme=default&chart=bars)
