@@ -13,3 +13,5 @@ And also [Ketey IDE.](ketey-ide.github.io)
 ![amadoucdiop-sketch's stats](https://github-stats-card-generator.vercel.app/api/svg?username=amadoucdiop-sketch&theme=default&chart=bars)
 
 ![stats2](https://v0-git-hub-streak-score-card-phi.vercel.app/api/card-with-avatar?username=amadoucdiop-sketch&theme=%7B%22backgroundColor%22%3A%22%230f172a%22%2C%22textColor%22%3A%22%23e2e8f0%22%2C%22accentColor%22%3A%22%230ea5e9%22%2C%22borderColor%22%3A%22%231e293b%22%2C%22waterColor%22%3A%22%230ea5e9%22%2C%22streakColor%22%3A%22%2306b6d4%22%7D)
+
+![stats3](https://github-readme-stats-fast.vercel.app/api?username=amadoucdiop-sketch&show_icons=true&theme=github_dark)
